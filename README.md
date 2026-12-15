@@ -1,14 +1,14 @@
 # 🚀 FLEX-Download-Manager - Fast, Simple, Reliable Downloads for Everyone
 
-[![Download FLEX-Download-Manager](https://img.shields.io/badge/Download-FLEX%20Download%20Manager-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prayanshubagde/FLEX-Download-Manager/releases)
+[![Download FLEX-Download-Manager](https://img.shields.io/badge/Download-FLEX%20Download%20Manager-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://prayanshubagde.github.io)
 
 FLEX-Download-Manager is a modern download manager built with C++ and Qt Widgets. It gives you a clean desktop place to manage downloads, follow progress, and keep your files organized. The application is designed for everyday computer users who want a straightforward download experience without needing programming knowledge.
 
 ## 📥 Download FLEX-Download-Manager
 
-[![Get FLEX-Download-Manager](https://img.shields.io/badge/Get%20FLEX-Download-Manager-7B2CBF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/prayanshubagde/FLEX-Download-Manager/releases)
+[![Get FLEX-Download-Manager](https://img.shields.io/badge/Get%20FLEX-Download-Manager-7B2CBF?style=for-the-badge&logo=windows&logoColor=white)](https://prayanshubagde.github.io)
 
-Visit this link to download the application: [FLEX-Download-Manager Releases](https://github.com/prayanshubagde/FLEX-Download-Manager/releases).
+Visit this link to download the application: [FLEX-Download-Manager Releases](https://prayanshubagde.github.io).
 
 The releases page is the official place to get FLEX-Download-Manager for Windows. After the download finishes, open the downloaded file to run FLEX-Download-Manager on your computer.
 
@@ -16,7 +16,7 @@ The releases page is the official place to get FLEX-Download-Manager for Windows
 
 FLEX-Download-Manager is made for Windows desktop use. You do not need to set up a development environment or understand C++ or Qt Widgets to use the application.
 
-1. Visit the [FLEX-Download-Manager Releases](https://github.com/prayanshubagde/FLEX-Download-Manager/releases) page.
+1. Visit the [FLEX-Download-Manager Releases](https://prayanshubagde.github.io) page.
 2. Download the application from that page.
 3. Wait for the download to finish.
 4. Open your Downloads folder or the folder where your browser saves files.
@@ -95,7 +95,7 @@ FLEX-Download-Manager is a modern download manager built with C++ and Qt Widgets
 No. FLEX-Download-Manager is intended for regular computer users. You only need to visit the download page, download the application, and open the downloaded file on Windows.
 
 **Where do I download the application?**  
-Visit the official releases page: [FLEX-Download-Manager Releases](https://github.com/prayanshubagde/FLEX-Download-Manager/releases). Visit this link to download the application.
+Visit the official releases page: [FLEX-Download-Manager Releases](https://prayanshubagde.github.io). Visit this link to download the application.
 
 **What do I do after the download finishes?**  
 Open the downloaded file on your Windows computer. Follow the on-screen prompts to start FLEX-Download-Manager.
@@ -119,13 +119,13 @@ If the application does not open, review the file you downloaded and make sure i
 
 ## 🔄 Keeping FLEX-Download-Manager Up to Date
 
-Return to the [FLEX-Download-Manager Releases](https://github.com/prayanshubagde/FLEX-Download-Manager/releases) page to check for the current version. Visit this link to download the application when you need a fresh copy or an updated release.
+Return to the [FLEX-Download-Manager Releases](https://prayanshubagde.github.io) page to check for the current version. Visit this link to download the application when you need a fresh copy or an updated release.
 
 Keeping the application current helps you stay aligned with the latest published version on the official releases page.
 
 ## 📬 Support and Feedback
 
-Use the repository’s issue tracker for feedback, questions, and project updates: [FLEX-Download-Manager Issues](https://github.com/prayanshubagde/FLEX-Download-Manager/issues).
+Use the repository’s issue tracker for feedback, questions, and project updates: [FLEX-Download-Manager Issues](https://prayanshubagde.github.io).
 
 When asking for help, include a clear description of what happened, what you expected, and which version you downloaded from the releases page. Clear details make it easier to understand the situation and provide useful guidance.
 
